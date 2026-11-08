@@ -1228,10 +1228,11 @@
     <!-- GENRE FILTER CHIPS -->
     <div class="filter-bar" id="genreFilterBar">
       <button class="filter-chip active" onclick="setCategoryFilter('all')">ทั้งหมด (All)</button>
+      <button class="filter-chip" onclick="setCategoryFilter('MMORPG')">MMORPG / ออนไลน์</button>
       <button class="filter-chip" onclick="setCategoryFilter('Action')">Action / ต่อสู้</button>
-      <button class="filter-chip" onclick="setCategoryFilter('Simulation')">Simulation / จำลองชีวิต</button>
-      <button class="filter-chip" onclick="setCategoryFilter('Strategy')">Strategy / กลยุทธ์</button>
       <button class="filter-chip" onclick="setCategoryFilter('RPG')">RPG / ผจญภัย</button>
+      <button class="filter-chip" onclick="setCategoryFilter('Strategy')">Strategy / กลยุทธ์</button>
+      <button class="filter-chip" onclick="setCategoryFilter('Simulation')">Simulation / จำลองชีวิต</button>
       <button class="filter-chip" onclick="setCategoryFilter('Arcade')">Arcade / อาร์เคด</button>
       <button class="filter-chip" onclick="setCategoryFilter('Party')">Party / ปาร์ตี้</button>
       <button class="filter-chip" onclick="setCategoryFilter('Casual')">Casual / เล่นเพลิน</button>
@@ -1311,13 +1312,14 @@
             <div class="form-group">
               <label class="form-label">หมวดหมู่ / แนวเกมส์ <span class="req">*</span></label>
               <select id="gameGenre" class="form-select" required>
+                <option value="MMORPG">MMORPG (เกมออนไลน์สวมบทบาท)</option>
+                <option value="RPG">RPG (สวมบทบาท / ผจญภัย)</option>
+                <option value="Action">Action (ต่อสู้ / แอ็กชัน)</option>
                 <option value="Simulation">Simulation (จำลองชีวิต / บริหาร)</option>
                 <option value="Strategy">Strategy (วางกลยุทธ์ / การ์ดเกม)</option>
-                <option value="RPG">RPG (สวมบทบาท / ผจญภัย)</option>
                 <option value="Arcade">Arcade (อาร์เคด / คลาสสิก)</option>
                 <option value="Party">Party (ปาร์ตี้ / บอร์ดเกม)</option>
                 <option value="Casual">Casual (เล่นเพลิน / ทั่วไป)</option>
-                <option value="Action">Action (ต่อสู้ / แอ็กชัน)</option>
               </select>
             </div>
             <div class="form-group">
@@ -1593,11 +1595,29 @@
         ],
         isFeatured: true,
         createdAt: 1730458000000
+      },
+      {
+        id: "final_slop_mogo",
+        title: "Final Slop — เกม MMORPG พิกเซล 3D (MOGO)",
+        playUrl: "https://tonhonbc69669-creator.github.io/mogo/",
+        iconUrl: "assets/mogo_icon.png",
+        bannerUrl: "assets/mogo_banner.jpg",
+        genre: "MMORPG",
+        platform: "Web / PC & Mobile (3D Pixel Open-World MMORPG)",
+        description: "ออกผจญภัยในโลกกว้าง 3D สไตล์ Pixel Retro MMORPG! สำรวจเมืองโบราณ Aurum Town ทุ่งหญ้าอรุณ ป่าสน ฟาร์มมอนสเตอร์เยลลี่เขียว (Green Jelly) อัปเลเวลตัวละคร รับภารกิจเควสต์จาก NPC ซื้อขายไอเทมโพชั่น และระบบขี่สัตว์พาหนะมังกรไฟสุดเท่ พร้อมระบบแชตและผู้เล่นออนไลน์บนเบราว์เซอร์",
+        screenshots: [
+          "assets/mogo_town.jpg",
+          "assets/mogo_mount.jpg",
+          "assets/mogo_battle.jpg",
+          "assets/mogo_field.jpg"
+        ],
+        isFeatured: true,
+        createdAt: 1730457000000
       }
     ];
 
     // LocalStorage Keys
-    const STORAGE_KEY = "my_game_vault_games_v11";
+    const STORAGE_KEY = "my_game_vault_games_v12";
     const ADMIN_PASS_KEY = "my_game_vault_admin_pass";
     const ADMIN_SESSION_KEY = "my_game_vault_admin_session";
 
@@ -1638,7 +1658,7 @@
         saveGames();
       }
 
-      // Sync and maintain official ordering for all 9 games
+      // Sync and maintain official ordering for all 10 games
       const orderIds = [
         "ghost_clan",
         "vanguard_online",
@@ -1648,7 +1668,8 @@
         "farm_sukjai",
         "aomao_aohak",
         "siam_guardian",
-        "gmon_battle"
+        "gmon_battle",
+        "final_slop_mogo"
       ];
 
       orderIds.forEach(id => {
@@ -1800,7 +1821,10 @@
 
       // Filter
       let filtered = games.filter(g => {
-        const matchesCategory = (currentFilter === "all") || (g.genre.toLowerCase() === currentFilter.toLowerCase());
+        const matchesCategory = (currentFilter === "all") || 
+          (g.genre.toLowerCase() === currentFilter.toLowerCase()) ||
+          (currentFilter === "RPG" && g.genre.toLowerCase().includes("rpg")) ||
+          (currentFilter === "MMORPG" && g.genre.toLowerCase().includes("mmo"));
         const searchTarget = `${g.title} ${g.genre} ${g.description} ${g.platform}`.toLowerCase();
         const matchesSearch = !currentSearch || searchTarget.includes(currentSearch.toLowerCase());
         return matchesCategory && matchesSearch;
