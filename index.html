@@ -1613,11 +1613,29 @@
         ],
         isFeatured: true,
         createdAt: 1730457000000
+      },
+      {
+        id: "demon_tower",
+        title: "หอคอยปีศาจ | Demon Tower",
+        playUrl: "https://tonhonbc69669-creator.github.io/TOWERDEMON/",
+        iconUrl: "assets/demon_tower_icon.png",
+        bannerUrl: "assets/demon_tower_banner.jpg",
+        genre: "RPG",
+        platform: "Web / Mobile & PC (Roguelike Co-op & PvP RPG)",
+        description: "คุณตื่นขึ้นมาในดินแดนอันตราย 'เอธิโอเปีย' ทางออกเดียวคือปีนหอคอยปีศาจให้ถึงชั้นที่ 1,000! เกมดาร์กแฟนตาซี Roguelike RPG ทอยลูกเต๋าและเล่นการ์ดสกิลต่อสู้ สุ่มกาชาอาวุธระดับเทพกรีก (0.01%) สวมใส่เครื่องราง ลุยหอฝึกฝนฟาร์มไม่จำกัด ท้าดวล PvP เรียลไทม์ หรือจับมือ Co-op ปีนหอคอยปีศาจสุดโหดที่หาก HP เหลือ 0 ตัวละครจะถูกลบหายไปตลอดกาล!",
+        screenshots: [
+          "assets/demon_tower_town.jpg",
+          "assets/demon_tower_battle.jpg",
+          "assets/demon_tower_gacha.jpg",
+          "assets/demon_tower_warning.jpg"
+        ],
+        isFeatured: true,
+        createdAt: 1730456000000
       }
     ];
 
     // LocalStorage Keys
-    const STORAGE_KEY = "my_game_vault_games_v12";
+    const STORAGE_KEY = "my_game_vault_games_v13";
     const ADMIN_PASS_KEY = "my_game_vault_admin_pass";
     const ADMIN_SESSION_KEY = "my_game_vault_admin_session";
 
@@ -1658,7 +1676,7 @@
         saveGames();
       }
 
-      // Sync and maintain official ordering for all 10 games
+      // Sync and maintain official ordering for all 11 games
       const orderIds = [
         "ghost_clan",
         "vanguard_online",
@@ -1669,7 +1687,8 @@
         "aomao_aohak",
         "siam_guardian",
         "gmon_battle",
-        "final_slop_mogo"
+        "final_slop_mogo",
+        "demon_tower"
       ];
 
       orderIds.forEach(id => {
