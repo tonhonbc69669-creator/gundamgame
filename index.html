@@ -1631,11 +1631,29 @@
         ],
         isFeatured: true,
         createdAt: 1730456000000
+      },
+      {
+        id: "dino_runranrun",
+        title: "dino RUNRANRUN — เกมไพ่แข่งวิ่งไดโนเสาร์",
+        playUrl: "https://dulcet-griffin-0f6c22.netlify.app/",
+        iconUrl: "assets/dino_run_icon.png",
+        bannerUrl: "assets/dino_run_banner.jpg",
+        genre: "Party",
+        platform: "Web / Mobile & PC (Online Card & Racing Party)",
+        description: "เกมไพ่แข่งวิ่งไดโนเสาร์สุดป่วน! แทงเดิมพันทายท็อป 3 ลุ้นเช็คพอยท์ 3 รอบสุดมันส์ สร้างห้องรหัส 5 ตัวเล่นกับเพื่อนออนไลน์ หรือฝึกซ้อมกับบอท AI 3 ระดับ สะสมกระดูกปลดล็อกไดโนเสาร์ 11 สายพันธุ์ (เร็กซ์เจ้าเขี้ยว, สไปโนครีบเพลิง, คาร์โนเขาคู่, ไดโลแผงคอซ่า ฯลฯ) พร้อมอีเว้นท์ RUNJURASIK POK และคลังการ์ดแข่งกว่า 100 ใบ",
+        screenshots: [
+          "assets/dino_run_lobby.jpg",
+          "assets/dino_run_race.jpg",
+          "assets/dino_run_shop.jpg",
+          "assets/dino_run_cards.jpg"
+        ],
+        isFeatured: true,
+        createdAt: 1730455000000
       }
     ];
 
     // LocalStorage Keys
-    const STORAGE_KEY = "my_game_vault_games_v13";
+    const STORAGE_KEY = "my_game_vault_games_v14";
     const ADMIN_PASS_KEY = "my_game_vault_admin_pass";
     const ADMIN_SESSION_KEY = "my_game_vault_admin_session";
 
@@ -1676,7 +1694,7 @@
         saveGames();
       }
 
-      // Sync and maintain official ordering for all 11 games
+      // Sync and maintain official ordering for all 12 games
       const orderIds = [
         "ghost_clan",
         "vanguard_online",
@@ -1688,7 +1706,8 @@
         "siam_guardian",
         "gmon_battle",
         "final_slop_mogo",
-        "demon_tower"
+        "demon_tower",
+        "dino_runranrun"
       ];
 
       orderIds.forEach(id => {
