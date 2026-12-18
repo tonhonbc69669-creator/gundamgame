@@ -854,10 +854,20 @@
       color: #fff;
     }
 
+    .modal-dialog > form {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+
     .modal-body {
       padding: 1.5rem;
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
       flex: 1;
+      min-height: 0;
     }
 
     .modal-footer {
@@ -1247,10 +1257,7 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-    <p style="margin-bottom: 0.5rem;"><strong>Gang Ai</strong> &bull; เว็บไซต์จัดเก็บและแชร์เกมส์เล่นบนเบราว์เซอร์</p>
-    <p style="color: var(--text-dim); font-size: 0.78rem;">
-      ดีไซน์ธีมสีน้ำเงิน-ดำ-ขาว แรงบันดาลใจจากสไตล์ GOG.com &bull; ผู้เล่นคลิกไอคอนหรือปุ่มเพื่อเล่นเกมส์ได้ทันที
-    </p>
+    <p><strong>Gang Ai</strong> &bull; เว็บไซต์จัดเก็บและแชร์เกมส์เล่นบนเบราว์เซอร์</p>
   </footer>
 
   <!-- ==================== MODALS ==================== -->
@@ -1331,7 +1338,7 @@
           <!-- ICON URL -->
           <div class="form-group">
             <label class="form-label">ลิงก์ไอคอนเกมส์ (Game Icon URL - รูปสี่เหลี่ยมจัตุรัส)</label>
-            <input type="url" id="gameIconUrl" class="form-input" placeholder="https://example.com/icon.png" oninput="updatePreviewIcon(this.value)">
+            <input type="text" id="gameIconUrl" class="form-input" placeholder="https://example.com/icon.png หรือ assets/icon.png" oninput="updatePreviewIcon(this.value)">
             <small style="color: var(--text-dim); font-size: 0.75rem;">ไอคอนนี้จะแสดงตรงการ์ดเกมส์ และผู้เล่นสามารถกดที่ไอคอนนี้เพื่อเริ่มเล่นเกมส์ได้ทันที</small>
             <div class="image-preview-box" style="height: 64px; width: 64px; margin-top: 6px;">
               <img id="iconPreviewImg" src="" alt="Icon Preview" style="display: none;">
@@ -1342,7 +1349,7 @@
           <!-- BANNER / PREVIEW IMAGE URL -->
           <div class="form-group">
             <label class="form-label">ลิงก์ภาพตัวอย่าง / แบนเนอร์ (Cover Banner URL)</label>
-            <input type="url" id="gameBannerUrl" class="form-input" placeholder="https://example.com/banner.jpg" oninput="updatePreviewBanner(this.value)">
+            <input type="text" id="gameBannerUrl" class="form-input" placeholder="https://example.com/banner.jpg หรือ assets/banner.jpg" oninput="updatePreviewBanner(this.value)">
             <small style="color: var(--text-dim); font-size: 0.75rem;">ภาพปกแสดงตัวอย่างเกมส์ อัตราส่วนประมาณ 16:9</small>
             <div class="image-preview-box">
               <img id="bannerPreviewImg" src="" alt="Banner Preview" style="display: none;">
@@ -1358,10 +1365,10 @@
 
           <!-- OPTIONS -->
           <div class="form-group">
-            <label class="form-checkbox-label">
-              <input type="checkbox" id="gameIsFeatured" class="form-checkbox">
-              <span>🌟 ตั้งเป็นเกมส์แนะนำเด่น (แสดงในแบนเนอร์ Hero ด้านบนสุด)</span>
-            </label>
+            <div style="font-size: 0.82rem; color: var(--cyan-accent); background: rgba(0, 229, 255, 0.08); border: 1px solid rgba(0, 229, 255, 0.25); padding: 0.65rem 0.85rem; border-radius: var(--radius-sm);">
+              🌟 <strong>ระบบแนะนำอัตโนมัติ:</strong> เว็บไซต์จะแสดงป้าย "แนะนำเด่น" และแบนเนอร์ Hero เฉพาะ <strong>5 เกมส์ล่าสุด</strong> โดยอัตโนมัติ เมื่อเพิ่มเกมส์ใหม่ เกมส์ที่เก่าสุดใน 5 อันดับจะถูกนำออกทันที
+            </div>
+            <input type="checkbox" id="gameIsFeatured" style="display: none;">
           </div>
 
         </div>
@@ -1463,7 +1470,7 @@
           "assets/screenshot_stats.png"
         ],
         isFeatured: true,
-        createdAt: 1730465000000
+        createdAt: 1730455000000
       },
       {
         id: "vanguard_online",
@@ -1479,7 +1486,7 @@
           "assets/vanguard_match.png"
         ],
         isFeatured: true,
-        createdAt: 1730464000000
+        createdAt: 1730456000000
       },
       {
         id: "math_tear_th",
@@ -1496,7 +1503,7 @@
           "assets/math_tear_battle.jpg"
         ],
         isFeatured: true,
-        createdAt: 1730464000000
+        createdAt: 1730457000000
       },
       {
         id: "keyboard_warrior",
@@ -1512,7 +1519,7 @@
           "assets/keyboard_warrior_2.png"
         ],
         isFeatured: true,
-        createdAt: 1730463000000
+        createdAt: 1730458000000
       },
       {
         id: "ilion_boardgame",
@@ -1528,7 +1535,7 @@
           "assets/ilion_board.png"
         ],
         isFeatured: true,
-        createdAt: 1730462000000
+        createdAt: 1730459000000
       },
       {
         id: "farm_sukjai",
@@ -1544,7 +1551,7 @@
           "assets/farm_gameplay.png"
         ],
         isFeatured: true,
-        createdAt: 1730461000000
+        createdAt: 1730460000000
       },
       {
         id: "aomao_aohak",
@@ -1560,7 +1567,7 @@
           "assets/aomao_card.png"
         ],
         isFeatured: true,
-        createdAt: 1730460000000
+        createdAt: 1730461000000
       },
       {
         id: "siam_guardian",
@@ -1577,7 +1584,7 @@
           "assets/siam_battle.jpg"
         ],
         isFeatured: true,
-        createdAt: 1730459000000
+        createdAt: 1730462000000
       },
       {
         id: "gmon_battle",
@@ -1594,7 +1601,7 @@
           "assets/gmon_rank.png"
         ],
         isFeatured: true,
-        createdAt: 1730458000000
+        createdAt: 1730463000000
       },
       {
         id: "final_slop_mogo",
@@ -1612,7 +1619,7 @@
           "assets/mogo_field.jpg"
         ],
         isFeatured: true,
-        createdAt: 1730457000000
+        createdAt: 1730464000000
       },
       {
         id: "demon_tower",
@@ -1630,7 +1637,7 @@
           "assets/demon_tower_warning.jpg"
         ],
         isFeatured: true,
-        createdAt: 1730456000000
+        createdAt: 1730465000000
       },
       {
         id: "dino_runranrun",
@@ -1648,12 +1655,12 @@
           "assets/dino_run_cards.jpg"
         ],
         isFeatured: true,
-        createdAt: 1730455000000
+        createdAt: 1730466000000
       }
     ];
 
     // LocalStorage Keys
-    const STORAGE_KEY = "my_game_vault_games_v14";
+    const STORAGE_KEY = "my_game_vault_games_v15";
     const ADMIN_PASS_KEY = "my_game_vault_admin_pass";
     const ADMIN_SESSION_KEY = "my_game_vault_admin_session";
 
@@ -1729,6 +1736,8 @@
         if (idxB !== -1) return 1;
         return (b.createdAt || 0) - (a.createdAt || 0);
       });
+      // Enforce: Only the 5 latest games are featured; older ones are automatically un-featured
+      syncLatestFeatured();
       saveGames();
 
       // 3. Check Admin Session
@@ -1742,7 +1751,24 @@
       setupHeroAutoPlay();
     }
 
+    const MAX_FEATURED_GAMES = 5;
+
+    function syncLatestFeatured() {
+      const sortedByNewest = [...games].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+      const latestIds = new Set(sortedByNewest.slice(0, MAX_FEATURED_GAMES).map(g => g.id));
+      games.forEach(g => {
+        g.isFeatured = latestIds.has(g.id);
+      });
+    }
+
+    function getFeaturedGames() {
+      return [...games]
+        .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
+        .slice(0, MAX_FEATURED_GAMES);
+    }
+
     function saveGames() {
+      syncLatestFeatured();
       localStorage.setItem(STORAGE_KEY, JSON.stringify(games));
     }
 
@@ -1760,11 +1786,7 @@
       const heroIndicators = document.getElementById("heroIndicators");
       const heroSection = document.getElementById("heroSection");
 
-      let featuredGames = games.filter(g => g.isFeatured);
-      if (featuredGames.length === 0) {
-        // If none marked featured, take up to 3 latest
-        featuredGames = games.slice(0, 3);
-      }
+      const featuredGames = getFeaturedGames();
 
       if (featuredGames.length === 0) {
         heroSection.style.display = "none";
@@ -1820,14 +1842,14 @@
     }
 
     function nextHeroSlide() {
-      let featuredGames = games.filter(g => g.isFeatured);
+      const featuredGames = getFeaturedGames();
       if (featuredGames.length <= 1) return;
       heroCurrentIndex = (heroCurrentIndex + 1) % featuredGames.length;
       updateHeroSlideUI();
     }
 
     function prevHeroSlide() {
-      let featuredGames = games.filter(g => g.isFeatured);
+      const featuredGames = getFeaturedGames();
       if (featuredGames.length <= 1) return;
       heroCurrentIndex = (heroCurrentIndex - 1 + featuredGames.length) % featuredGames.length;
       updateHeroSlideUI();
@@ -1874,7 +1896,7 @@
       } else if (currentSort === "title") {
         filtered.sort((a, b) => a.title.localeCompare(b.title, 'th'));
       } else if (currentSort === "featured") {
-        filtered.sort((a, b) => (b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0));
+        filtered.sort((a, b) => ((b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0)) || ((b.createdAt || 0) - (a.createdAt || 0)));
       }
 
       badge.innerText = `${filtered.length} เกมส์`;
