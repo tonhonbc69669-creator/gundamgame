@@ -66,6 +66,46 @@
     - **ลิงก์เข้าเล่น:** [https://dulcet-griffin-0f6c22.netlify.app/](https://dulcet-griffin-0f6c22.netlify.app/)  
     - **คำอธิบาย:** เกมไพ่แข่งวิ่งไดโนเสาร์สุดป่วน! แทงเดิมพันทายท็อป 3 ลุ้นเช็คพอยท์ 3 รอบ สร้างห้องเล่นกับเพื่อนออนไลน์หรือฝึกซ้อมกับบอท AI 3 ระดับ สะสมกระดูกปลดล็อกไดโนเสาร์ 11 สายพันธุ์ พร้อมคลังการ์ดแข่งกว่า 100 ใบ
 
+13. **ซิ่งตุ๊กตุ๊กทะลุเยาวราช (Yaowarat Tuk-Tuk Crazy Drift)**  
+    - **แนวเกม:** `Arcade` (ขับรถตุ๊กตุ๊กดริฟต์ 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/yaowarat-tuktuk-crazy-drift/](https://7717-create.github.io/yaowarat-tuktuk-crazy-drift/)
+
+14. **คืนหลอนเรือนไทย หนีกระสือและเปรต (Thai Haunted House Survival)**  
+    - **แนวเกม:** `Action` (เอาชีวิตรอดสยองขวัญ 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/thai-haunted-house-survival/](https://7717-create.github.io/thai-haunted-house-survival/)
+
+15. **มหกรรมงานวัด 3D (Neon Temple Fair Plaza)**  
+    - **แนวเกม:** `Casual` (มินิเกมงานวัด 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/neon-temple-fair-plaza/](https://7717-create.github.io/neon-temple-fair-plaza/)
+
+16. **ศึกเรือหางยาวซิ่งคลอง (Long-Tail Boat Canal Rush)**  
+    - **แนวเกม:** `Arcade` (แข่งเรือหางยาว 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/long-tail-boat-canal-rush/](https://7717-create.github.io/long-tail-boat-canal-rush/)
+
+17. **สังเวียนมวยไทยลานวัด (Muay Thai Wat Fair Fighter)**  
+    - **แนวเกม:** `Action` (ต่อสู้มวยไทย 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/muay-thai-wat-fair-fighter/](https://7717-create.github.io/muay-thai-wat-fair-fighter/)
+
+18. **รถเมล์สาย 8 ซิ่งนรก (Line 8 Hell Bus Fast & Furious Bangkok)**  
+    - **แนวเกม:** `Arcade` (ขับรถเมล์สาย 8 ซิ่ง 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/line-8-hell-bus-bangkok/](https://7717-create.github.io/line-8-hell-bus-bangkok/)
+
+19. **ครัวผัดกะเพราไฟลุก (Pad Kaprao Chaos Wok on Fire)**  
+    - **แนวเกม:** `Simulation` (ทำอาหาร 3D ป้าแจ่ม)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/pad-kaprao-chaos-wok-on-fire/](https://7717-create.github.io/pad-kaprao-chaos-wok-on-fire/)
+
+20. **ศึกยักษ์วัดแจ้ง vs พญานาค (Kaiju Bangkok Yak Wat Arun vs Phaya Naga)**  
+    - **แนวเกม:** `Action` (ต่อสู้ไคจู 3D กลางกรุงเทพฯ)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/kaiju-bangkok-yak-vs-naga/](https://7717-create.github.io/kaiju-bangkok-yak-vs-naga/)
+
+21. **พี่วินทะลุฟุตบาท (Win-Motorsai Bangkok Sidewalk Parkour)**  
+    - **แนวเกม:** `Arcade` (ซิ่งมอเตอร์ไซค์วินฝ่าฟุตบาท 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/win-motorsai-sidewalk-parkour/](https://7717-create.github.io/win-motorsai-sidewalk-parkour/)
+
+22. **หมาเจ้าถิ่นหน้าเซเว่น (Soi Dog 7-Eleven AC Wars)**  
+    - **แนวเกม:** `Simulation` (จำลองชีวิตหมาซอยเฝ้าแอร์เซเว่น 3D)  
+    - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/soi-dog-7eleven-ac-wars/](https://7717-create.github.io/soi-dog-7eleven-ac-wars/)
+
 ---
 
 ## 🌟 ฟังก์ชันหลักของ Gang Ai
