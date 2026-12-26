@@ -106,6 +106,11 @@
     - **แนวเกม:** `Simulation` (จำลองชีวิตหมาซอยเฝ้าแอร์เซเว่น 3D)  
     - **ลิงก์เข้าเล่น:** [https://7717-create.github.io/soi-dog-7eleven-ac-wars/](https://7717-create.github.io/soi-dog-7eleven-ac-wars/)
 
+23. **Cardfight!! Vanguard ออนไลน์ 100% (Arena Vanguard)**  
+    - **แนวเกม:** `Strategy` (การ์ดเกมต่อสู้ออนไลน์ 100%)  
+    - **ลิงก์เข้าเล่น:** [https://arenavanguard.online/vanguard/](https://arenavanguard.online/vanguard/)  
+    - **คำอธิบาย:** เวอร์ชันออนไลน์เต็มรูปแบบ 100%! สมัครบัญชีเข้าสู่โลกแวนการ์ดครั้งแรกเลือกเด็คฟรี 1 เด็ค รับฟรี 10,000 Coin เปิดซองสุ่มการ์ด จัดเด็ค และประลองกับผู้เล่นจริงแบบเรียลไทม์
+
 ---
 
 ## 🌟 ฟังก์ชันหลักของ Gang Ai

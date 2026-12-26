@@ -1814,11 +1814,28 @@
         ],
         isFeatured: true,
         createdAt: 1730476000000
+      },
+      {
+        id: "arena_vanguard_online",
+        title: "Cardfight!! Vanguard ออนไลน์ 100% (Arena Vanguard)",
+        playUrl: "https://arenavanguard.online/vanguard/",
+        iconUrl: "assets/vanguard_icon.png",
+        bannerUrl: "assets/vanguard_banner.jpg",
+        genre: "Strategy",
+        platform: "Web / PC & Mobile (ออนไลน์ 100% · Multiplayer)",
+        description: "เวอร์ชันออนไลน์เต็มรูปแบบ 100%! สมัครบัญชีเข้าสู่โลกแวนการ์ดครั้งแรกเลือกเด็คฟรี 1 เด็ค พร้อมรับฟรี 10,000 Coin เปิดซองสุ่มการ์ด (ซองละ 200 Coin / 10 ซอง 1,500 Coin) จัดเด็ค และประลองการ์ดไฟท์กับผู้เล่นจริงแบบเรียลไทม์บนเบราว์เซอร์",
+        screenshots: [
+          "assets/arena_vanguard_banner.jpg",
+          "assets/vanguard_lobby.png",
+          "assets/vanguard_match.png"
+        ],
+        isFeatured: true,
+        createdAt: 1730477000000
       }
     ];
 
     // LocalStorage Keys
-    const STORAGE_KEY = "my_game_vault_games_v16";
+    const STORAGE_KEY = "my_game_vault_games_v17";
     const ADMIN_PASS_KEY = "my_game_vault_admin_pass";
     const ADMIN_SESSION_KEY = "my_game_vault_admin_session";
 
@@ -1859,7 +1876,7 @@
         saveGames();
       }
 
-      // Sync and maintain official ordering for all 22 games
+      // Sync and maintain official ordering for all 23 games
       const orderIds = [
         "ghost_clan",
         "vanguard_online",
@@ -1882,7 +1899,8 @@
         "pad_kaprao_chaos",
         "kaiju_yak_naga",
         "win_motorsai_parkour",
-        "soi_dog_7eleven"
+        "soi_dog_7eleven",
+        "arena_vanguard_online"
       ];
 
       orderIds.forEach(id => {
